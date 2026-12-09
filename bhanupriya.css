@@ -1,0 +1,111 @@
+
+/* Navigation Bar */
+.navbar {
+    background-color: navy;
+    padding: 15px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.navbar h2 {
+    color: white;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Home Section */
+.home {
+    background-color: lightblue;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.home h1 {
+    color: navy;
+    font-size: 40px;
+}
+
+.home p {
+    font-size: 20px;
+}
+
+button {
+    background-color: navy;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Places Section */
+.places {
+    text-align: center;
+    padding: 30px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: lightblue;
+    width: 250px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+}
+
+/* About Section */
+.about {
+    background-color: lightblue;
+    text-align: center;
+    padding: 40px;
+}
+
+.about p {
+    font-size: 18px;
+}
+
+/* Contact Section */
+.contact {
+    text-align: center;
+    padding: 30px;
+}
+
+input, textarea {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    width: 250px;
+}
+
+/* Footer */
+.footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
